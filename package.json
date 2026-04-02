@@ -1,0 +1,22 @@
+{
+  "name": "quizwhiz-ai-quiz-generator",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "client": "cd Client && npm run dev",
+    "build": "cd Client && npm run build",
+    "migrate": "node aws/migrations/run.js",
+    "deploy": "cd aws && sam build && sam deploy",
+    "deploy:guided": "cd aws && sam build && sam deploy --guided",
+    "local": "cd aws && sam build && sam local start-api --env-vars env.json --port 8080"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "AI Quiz Generator — Serverless (Lambda + API Gateway + Cognito + RDS)",
+  "dependencies": {
+    "dotenv": "^17.4.0",
+    "pg": "^8.20.0"
+  }
+}
